@@ -12,7 +12,7 @@ I'm Arpit, Lead Product Designer at BlueStacks. I design the product, build the 
   <a href="https://appyships.pages.dev/work/shorts-maker"><img src="https://raw.githubusercontent.com/arpityadav-bst/arpityadav-bst/main/art/card-shorts.webp" width="49%" alt="Blue AI Shorts Maker: a brand in, finished Shorts out" /></a>
   <a href="https://appyships.pages.dev/work/ai-channels"><img src="https://raw.githubusercontent.com/arpityadav-bst/arpityadav-bst/main/art/card-channels.webp" width="49%" alt="Four AI channels: agents pick, make, review and schedule" /></a>
   <a href="https://appyships.pages.dev/work/breakdown"><img src="https://raw.githubusercontent.com/arpityadav-bst/arpityadav-bst/main/art/card-breakdown.webp" width="49%" alt="Trailer Breakdown Generator: any game trailer to a finished video" /></a>
-  <a href="https://appyships.pages.dev/work/designer-agent"><img src="https://raw.githubusercontent.com/arpityadav-bst/arpityadav-bst/main/art/card-agent.webp" width="49%" alt="Designer Agent: production screens in 20 minutes, not 4 hours" /></a>
+  <a href="https://appyships.pages.dev/work/designer-agent"><img src="https://raw.githubusercontent.com/arpityadav-bst/arpityadav-bst/main/art/card-agent.webp" width="49%" alt="Designer Agent: learns my taste, then draws real screens" /></a>
 </p>
 
 ### Skills you can install
